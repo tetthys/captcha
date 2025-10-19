@@ -1,0 +1,14 @@
+{
+  "name": "tetthys/captcha",
+  "description": "Lightweight, framework-agnostic captcha generator and validator for PHP 8.3+.",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Tetthys\\Captcha\\": "src/"
+    }
+  },
+  "require": {
+    "php": "^8.3"
+  }
+}
